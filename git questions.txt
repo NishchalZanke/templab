@@ -1,0 +1,29 @@
+Initialize a new repository using Git and commit a README.md file.
+
+Create a simple Hello World web application (Python/Node.js) and run it locally.
+
+Build a Docker image for the application.
+
+Create a new branch named feature-app and switch to it.
+
+Push your project to GitHub.
+
+Run the Docker container and access the application in the browser.
+
+Create and commit changes in a new branch and push it to GitHub.
+
+Create a Dockerfile for your application.
+
+Create a Pipeline project in Jenkins.
+
+Merge the feature-app branch into the main branch.
+
+Build and run the Docker container locally.
+
+Configure Jenkins pipeline to pull code from GitHub.
+
+Develop a simple Hello World application and commit it using Git.
+
+Push a Docker image to Docker Hub.
+
+Create pipeline stages in Jenkins to build and run the application.
